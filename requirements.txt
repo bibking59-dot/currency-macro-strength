@@ -1,0 +1,6 @@
+pandas
+numpy
+requests
+scipy
+fredapi
+python-dateutil
